@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training datasets and outputs
+data/
+datasets/
+runs/
+checkpoints/
+*.pt
+*.pth
+
+# C++ and Verilator generated files
+build/
+obj_dir/
+*.o
+*.out
+
+# Simulation waveforms
+*.vcd
+*.fst
+
+# Local environment and secrets
+.env
+.vscode/
